@@ -1,0 +1,3 @@
+Hello, my name is Ammara sirkhot.
+This is my first GitHub project.
+I’m learning how to use version control and collaborate using GitHub.
